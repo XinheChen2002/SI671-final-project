@@ -1,0 +1,11 @@
+{
+  "n_common": 98,
+  "excluded": {
+    "15456": "FL",
+    "79338": "LNW"
+  },
+  "dates_2025": 250,
+  "returns": "observed 2025 total returns, ln(1+r), no cash padding",
+  "seed": 671,
+  "resolution": 1.0
+}

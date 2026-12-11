@@ -1,0 +1,14 @@
+{
+  "formation": [
+    "2024-01-01",
+    "2024-12-31"
+  ],
+  "n_days": 252,
+  "n_stocks": 100,
+  "return": "ln(1+DlyRet), total return",
+  "mi_bins": 5,
+  "mi_estimator": "equal-frequency discretisation, empirical joint, natural log (nats)",
+  "mi_diagonal": "entropy of binned series (not set to 1)",
+  "source_sha256": "c4964b25cb98df43d51e754a8b4c764182972380c5bc565c0236f4d290d27598",
+  "order": "permno_list_2025.csv"
+}

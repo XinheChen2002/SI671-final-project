@@ -1,0 +1,8 @@
+{
+  "baseline": "random",
+  "n_portfolios": 300,
+  "annualization": 252,
+  "returns": "crsp_2025_outputs/holding_returns_2025.csv (cash-adjusted: 0% after exit)",
+  "comparison": "strategy means vs random (not paired); ratio = mean vol / mean stock vol; interaction assigned to the ratio component; reverse order saved as *_alt",
+  "note": "descriptive, post-hoc; one evaluation year; the ratio is not a pure correlation measure (also reflects stock-vol dispersion, weight drift, post-exit cash); no significance test"
+}

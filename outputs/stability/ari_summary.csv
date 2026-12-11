@@ -1,0 +1,13 @@
+comparison,n_common,ARI,note
+pearson: 2024 vs 2025 (main),98,0.21842504042535918,"2024 partition from 100 stocks, restricted to common set"
+pearson: 2024 vs 2025 (rebuilt on common set),98,0.21359766593251553,both years rebuilt on the same stocks
+mi: 2024 vs 2025 (main),98,0.17431811693872784,"2024 partition from 100 stocks, restricted to common set"
+mi: 2024 vs 2025 (rebuilt on common set),98,0.17431811693872784,both years rebuilt on the same stocks
+"pearson vs MI, 2024",100,0.2453880353801895,"same year, between methods"
+"pearson vs MI, 2025",98,0.3422322683120533,"same year, between methods"
+"pearson 2024: Louvain seed noise (mean pairwise, 20 seeds)",98,0.8998821747455057,min 0.717
+"pearson 2025: Louvain seed noise (mean pairwise, 20 seeds)",98,0.9390057975137945,min 0.763
+"mi 2024: Louvain seed noise (mean pairwise, 20 seeds)",98,0.9442050112452719,min 0.898
+"mi 2025: Louvain seed noise (mean pairwise, 20 seeds)",98,0.9356187998126538,min 0.802
+pearson: permutation null (2000 shuffles),98,-4.2104009142306055e-05,95th pct 0.026; observed 0.218; share >= observed 0.0000
+mi: permutation null (2000 shuffles),98,-0.0001159914878156385,95th pct 0.026; observed 0.174; share >= observed 0.0000

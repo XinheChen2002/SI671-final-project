@@ -1,0 +1,15 @@
+{
+  "n_trials": 100,
+  "base_seed": 671,
+  "seed_rule": "SeedSequence([671, strategy_id, trial])",
+  "strategy_ids": {
+    "pearson_community": 0,
+    "mi_community": 1,
+    "random": 2
+  },
+  "portfolio_size": 20,
+  "weights": "initial equal, buy-and-hold, no rebalancing",
+  "exit_rule": "exit event day return counted once; wealth then cash at 0% return",
+  "annualization_days": 252,
+  "return_to_volatility": "cumulative return / annualized volatility, risk-free rate = 0"
+}
